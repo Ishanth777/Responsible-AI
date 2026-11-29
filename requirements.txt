@@ -1,0 +1,24 @@
+# Core Data & Numerical Computing
+pandas>=3.0.3
+numpy>=2.4.6
+scipy>=1.17.1
+joblib>=1.5.3
+
+# Visualization
+matplotlib>=3.11.2
+seaborn>=0.13.2
+plotly>=7.2.0
+
+# Machine Learning Models
+scikit-learn>=1.8.0
+xgboost>=3.4.1
+lightgbm>=4.7.0
+
+# Explainable AI (XAI) & Fairness Auditing
+shap>=0.54.1
+PyALE>=1.2.0
+fairlearn>=0.15.0
+
+# Notebook & Dataset Acquisition
+nbformat>=5.11.1
+kagglehub>=1.0.3

@@ -1,0 +1,105 @@
+{
+  "n_rows": 54600,
+  "n_cols": 75,
+  "missing_values": 0,
+  "duplicate_rows": 0,
+  "unique_players": 1248,
+  "unique_matches": 1050,
+  "unique_teams": 48,
+  "unused_substitutes_count": 23042,
+  "active_appearances_count": 31558,
+  "categories": {
+    "demographic": [
+      "age",
+      "nationality",
+      "height_cm",
+      "weight_kg"
+    ],
+    "characteristics": [
+      "position",
+      "preferred_foot",
+      "club_name",
+      "market_value_eur",
+      "jersey_number"
+    ],
+    "match_context": [
+      "match_id",
+      "match_date",
+      "stadium",
+      "city",
+      "opponent_team",
+      "tournament_stage",
+      "match_result",
+      "goals_team",
+      "goals_opponent"
+    ],
+    "offensive": [
+      "goals",
+      "assists",
+      "shots",
+      "shots_on_target",
+      "expected_goals_xg",
+      "expected_assists_xa",
+      "key_passes",
+      "successful_passes",
+      "total_passes",
+      "pass_accuracy",
+      "dribbles_attempted",
+      "successful_dribbles",
+      "crosses",
+      "successful_crosses",
+      "offsides"
+    ],
+    "defensive": [
+      "tackles",
+      "interceptions",
+      "clearances",
+      "blocks",
+      "aerial_duels_won",
+      "aerial_duels_lost",
+      "recoveries",
+      "defensive_actions",
+      "fouls_committed",
+      "fouls_suffered",
+      "yellow_cards",
+      "red_cards"
+    ],
+    "goalkeeping": [
+      "saves",
+      "save_percentage",
+      "punches",
+      "clean_sheet",
+      "goals_conceded",
+      "penalty_saves"
+    ],
+    "physical": [
+      "minutes_played",
+      "distance_covered_km",
+      "sprint_distance_km",
+      "top_speed_kmh",
+      "accelerations",
+      "decelerations",
+      "stamina_score"
+    ],
+    "performance_indicators": [
+      "offensive_contribution",
+      "defensive_contribution",
+      "possession_impact",
+      "pressure_resistance",
+      "creativity_score",
+      "consistency_score",
+      "clutch_performance_score"
+    ],
+    "tournament_level": [
+      "total_goals_tournament",
+      "total_assists_tournament",
+      "total_minutes_tournament",
+      "player_of_match_awards",
+      "tournament_rating"
+    ],
+    "targets": [
+      "player_rating",
+      "performance_score"
+    ]
+  }
+}
