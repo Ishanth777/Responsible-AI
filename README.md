@@ -3,6 +3,14 @@
 
 An academically rigorous, fully reproducible Explainable AI (XAI) pipeline for high-dimensional tabular data analysis.
 
+### Team Members
+- **Ishanth G** (`1BM24CD023`)
+- **Kruthika S** (`1BM24CD031`)
+- **Aditi** (`1BM24CD002`)
+- **S Rahul** (`1BM24CD054`)
+
+See [`AAT_Sheet.md`](AAT_Sheet.md) for the complete Assignment Brief & AAT Sheet summary.
+
 ### Project Structure
 
 ```
